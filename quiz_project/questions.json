@@ -1,0 +1,1432 @@
+[
+    {
+        "category": "limits",
+        "question": "What is lim(x→2) (x² - 4)/(x - 2)?",
+        "options": [
+            "4",
+            "2",
+            "0",
+            "undefined"
+        ],
+        "answer": "4"
+    },
+    {
+        "category": "limits",
+        "question": "What is lim(x→0) sin(x)/x?",
+        "options": [
+            "1",
+            "0",
+            "∞",
+            "undefined"
+        ],
+        "answer": "1"
+    },
+    {
+        "category": "limits",
+        "question": "What is lim(x→∞) 1/x?",
+        "options": [
+            "0",
+            "1",
+            "∞",
+            "-1"
+        ],
+        "answer": "0"
+    },
+    {
+        "category": "limits",
+        "question": "What is lim(x→0) (1 - cos x)/x?",
+        "options": [
+            "0",
+            "1",
+            "1/2",
+            "∞"
+        ],
+        "answer": "0"
+    },
+    {
+        "category": "limits",
+        "question": "What is lim(x→∞) (3x² + 2x)/(x² - 1)?",
+        "options": [
+            "3",
+            "2",
+            "0",
+            "∞"
+        ],
+        "answer": "3"
+    },
+    {
+        "category": "limits",
+        "question": "What is lim(x→0⁺) ln(x)?",
+        "options": [
+            "-∞",
+            "0",
+            "1",
+            "∞"
+        ],
+        "answer": "-∞"
+    },
+    {
+        "category": "limits",
+        "question": "What is lim(x→0) (e^x - 1)/x?",
+        "options": [
+            "1",
+            "0",
+            "e",
+            "∞"
+        ],
+        "answer": "1"
+    },
+    {
+        "category": "limits",
+        "question": "What is lim(x→3) (x² - 9)/(x - 3)?",
+        "options": [
+            "6",
+            "3",
+            "9",
+            "0"
+        ],
+        "answer": "6"
+    },
+    {
+        "category": "limits",
+        "question": "lim(x→∞) (5x³ - 2)/(2x³ + 7) equals?",
+        "options": [
+            "5/2",
+            "0",
+            "∞",
+            "2/5"
+        ],
+        "answer": "5/2"
+    },
+    {
+        "category": "limits",
+        "question": "What is lim(x→0) tan(x)/x?",
+        "options": [
+            "1",
+            "0",
+            "∞",
+            "1/2"
+        ],
+        "answer": "1"
+    },
+    {
+        "category": "limits",
+        "question": "lim(x→0⁺) x·ln(x) equals?",
+        "options": [
+            "0",
+            "-∞",
+            "1",
+            "-1"
+        ],
+        "answer": "0"
+    },
+    {
+        "category": "limits",
+        "question": "What is lim(x→∞) (1 + 1/x)^x?",
+        "options": [
+            "e",
+            "1",
+            "∞",
+            "0"
+        ],
+        "answer": "e"
+    },
+    {
+        "category": "continuity",
+        "question": "A function f is continuous at x = a if lim(x→a) f(x) equals?",
+        "options": [
+            "f(a)",
+            "f'(a)",
+            "0",
+            "1"
+        ],
+        "answer": "f(a)"
+    },
+    {
+        "category": "continuity",
+        "question": "Which of the following functions is NOT continuous at x = 0?",
+        "options": [
+            "1/x",
+            "sin(x)",
+            "cos(x)",
+            "x²"
+        ],
+        "answer": "1/x"
+    },
+    {
+        "category": "continuity",
+        "question": "The Intermediate Value Theorem applies to functions that are?",
+        "options": [
+            "Continuous on [a,b]",
+            "Differentiable on (a,b)",
+            "Increasing on [a,b]",
+            "Bounded on [a,b]"
+        ],
+        "answer": "Continuous on [a,b]"
+    },
+    {
+        "category": "derivatives",
+        "question": "What is the derivative of x^n with respect to x?",
+        "options": [
+            "n·x^(n-1)",
+            "x^(n+1)/(n+1)",
+            "n·x^n",
+            "(n-1)·x^n"
+        ],
+        "answer": "n·x^(n-1)"
+    },
+    {
+        "category": "derivatives",
+        "question": "What is d/dx(sin x)?",
+        "options": [
+            "cos x",
+            "-sin x",
+            "-cos x",
+            "tan x"
+        ],
+        "answer": "cos x"
+    },
+    {
+        "category": "derivatives",
+        "question": "What is d/dx(cos x)?",
+        "options": [
+            "-sin x",
+            "sin x",
+            "-cos x",
+            "tan x"
+        ],
+        "answer": "-sin x"
+    },
+    {
+        "category": "derivatives",
+        "question": "What is d/dx(e^x)?",
+        "options": [
+            "e^x",
+            "x·e^(x-1)",
+            "e^(x-1)",
+            "x·e^x"
+        ],
+        "answer": "e^x"
+    },
+    {
+        "category": "derivatives",
+        "question": "What is d/dx(ln x)?",
+        "options": [
+            "1/x",
+            "x",
+            "e^x",
+            "ln x"
+        ],
+        "answer": "1/x"
+    },
+    {
+        "category": "derivatives",
+        "question": "What is d/dx(tan x)?",
+        "options": [
+            "sec²x",
+            "cos²x",
+            "-csc²x",
+            "sin²x"
+        ],
+        "answer": "sec²x"
+    },
+    {
+        "category": "derivatives",
+        "question": "By the chain rule, d/dx[f(g(x))] equals?",
+        "options": [
+            "f'(g(x))·g'(x)",
+            "f'(x)·g'(x)",
+            "f(g'(x))",
+            "f'(g(x))"
+        ],
+        "answer": "f'(g(x))·g'(x)"
+    },
+    {
+        "category": "derivatives",
+        "question": "What is d/dx(x·sin x) using the product rule?",
+        "options": [
+            "sin x + x·cos x",
+            "cos x + x·sin x",
+            "x·cos x",
+            "sin x - x·cos x"
+        ],
+        "answer": "sin x + x·cos x"
+    },
+    {
+        "category": "derivatives",
+        "question": "What is the derivative of arctan(x)?",
+        "options": [
+            "1/(1+x²)",
+            "-1/(1+x²)",
+            "1/√(1-x²)",
+            "-1/√(1-x²)"
+        ],
+        "answer": "1/(1+x²)"
+    },
+    {
+        "category": "derivatives",
+        "question": "What is the derivative of arcsin(x)?",
+        "options": [
+            "1/√(1-x²)",
+            "-1/√(1-x²)",
+            "1/(1+x²)",
+            "√(1-x²)"
+        ],
+        "answer": "1/√(1-x²)"
+    },
+    {
+        "category": "derivatives",
+        "question": "Using the quotient rule, d/dx[u/v] equals?",
+        "options": [
+            "(v·u' - u·v')/v²",
+            "(u·v' - v·u')/v²",
+            "(u'·v')/v²",
+            "(u' - v')/v"
+        ],
+        "answer": "(v·u' - u·v')/v²"
+    },
+    {
+        "category": "derivatives",
+        "question": "What is d/dx(a^x) where a > 0?",
+        "options": [
+            "a^x · ln a",
+            "x · a^(x-1)",
+            "a^x",
+            "a^x / ln a"
+        ],
+        "answer": "a^x · ln a"
+    },
+    {
+        "category": "derivatives",
+        "question": "What is the second derivative of x⁴?",
+        "options": [
+            "12x²",
+            "4x³",
+            "24x",
+            "4x"
+        ],
+        "answer": "12x²"
+    },
+    {
+        "category": "derivatives",
+        "question": "d/dx(sec x) equals?",
+        "options": [
+            "sec x · tan x",
+            "-csc x · cot x",
+            "tan²x",
+            "cos x / sin²x"
+        ],
+        "answer": "sec x · tan x"
+    },
+    {
+        "category": "derivatives",
+        "question": "d/dx(csc x) equals?",
+        "options": [
+            "-csc x · cot x",
+            "csc x · cot x",
+            "-sec x · tan x",
+            "cot²x"
+        ],
+        "answer": "-csc x · cot x"
+    },
+    {
+        "category": "derivatives",
+        "question": "What is d/dx(cot x)?",
+        "options": [
+            "-csc²x",
+            "sec²x",
+            "csc²x",
+            "-sec²x"
+        ],
+        "answer": "-csc²x"
+    },
+    {
+        "category": "derivatives",
+        "question": "If f(x) = x³ - 3x² + 2x, then f'(x) equals?",
+        "options": [
+            "3x² - 6x + 2",
+            "3x² - 3x + 2",
+            "x² - 6x + 2",
+            "3x² - 6x"
+        ],
+        "answer": "3x² - 6x + 2"
+    },
+    {
+        "category": "derivatives",
+        "question": "What is the derivative of ln(sin x)?",
+        "options": [
+            "cot x",
+            "tan x",
+            "1/sin x",
+            "-cot x"
+        ],
+        "answer": "cot x"
+    },
+    {
+        "category": "applications_of_derivatives",
+        "question": "A critical point of f(x) occurs when f'(x) is?",
+        "options": [
+            "0 or undefined",
+            "positive",
+            "negative",
+            "equal to f(x)"
+        ],
+        "answer": "0 or undefined"
+    },
+    {
+        "category": "applications_of_derivatives",
+        "question": "The Mean Value Theorem states that for f continuous on [a,b] and differentiable on (a,b), there exists c where f'(c) equals?",
+        "options": [
+            "(f(b)-f(a))/(b-a)",
+            "f(b)-f(a)",
+            "(f(a)+f(b))/2",
+            "(a+b)/2"
+        ],
+        "answer": "(f(b)-f(a))/(b-a)"
+    },
+    {
+        "category": "applications_of_derivatives",
+        "question": "If f'(x) > 0 on (a,b), then f is?",
+        "options": [
+            "Increasing on (a,b)",
+            "Decreasing on (a,b)",
+            "Concave up on (a,b)",
+            "Constant on (a,b)"
+        ],
+        "answer": "Increasing on (a,b)"
+    },
+    {
+        "category": "applications_of_derivatives",
+        "question": "If f''(x) > 0 on (a,b), then f is?",
+        "options": [
+            "Concave up on (a,b)",
+            "Concave down on (a,b)",
+            "Increasing on (a,b)",
+            "Decreasing on (a,b)"
+        ],
+        "answer": "Concave up on (a,b)"
+    },
+    {
+        "category": "applications_of_derivatives",
+        "question": "An inflection point occurs where f''(x)?",
+        "options": [
+            "Changes sign",
+            "Equals zero only",
+            "Is undefined only",
+            "Is positive"
+        ],
+        "answer": "Changes sign"
+    },
+    {
+        "category": "applications_of_derivatives",
+        "question": "By L'Hôpital's Rule, if lim f/g gives 0/0, then the limit equals?",
+        "options": [
+            "lim f'/g'",
+            "lim f·g",
+            "lim f'/g",
+            "lim f/g'"
+        ],
+        "answer": "lim f'/g'"
+    },
+    {
+        "category": "applications_of_derivatives",
+        "question": "For a local minimum at x=c using the second derivative test, f''(c) must be?",
+        "options": [
+            "> 0",
+            "< 0",
+            "= 0",
+            "undefined"
+        ],
+        "answer": "> 0"
+    },
+    {
+        "category": "applications_of_derivatives",
+        "question": "Rolle's Theorem requires f(a) = f(b) and guarantees the existence of c in (a,b) where f'(c) equals?",
+        "options": [
+            "0",
+            "f(a)",
+            "(f(a)+f(b))/2",
+            "1"
+        ],
+        "answer": "0"
+    },
+    {
+        "category": "applications_of_derivatives",
+        "question": "The linearization L(x) of f at x = a is?",
+        "options": [
+            "f(a) + f'(a)(x-a)",
+            "f(a) + f(a)(x-a)",
+            "f'(a)(x-a)",
+            "f(a)·f'(a)"
+        ],
+        "answer": "f(a) + f'(a)(x-a)"
+    },
+    {
+        "category": "integrals",
+        "question": "What is ∫ x² dx?",
+        "options": [
+            "x³/3 + C",
+            "2x + C",
+            "x³ + C",
+            "3x² + C"
+        ],
+        "answer": "x³/3 + C"
+    },
+    {
+        "category": "integrals",
+        "question": "What is ∫ cos x dx?",
+        "options": [
+            "sin x + C",
+            "-sin x + C",
+            "-cos x + C",
+            "tan x + C"
+        ],
+        "answer": "sin x + C"
+    },
+    {
+        "category": "integrals",
+        "question": "What is ∫ sin x dx?",
+        "options": [
+            "-cos x + C",
+            "cos x + C",
+            "-sin x + C",
+            "tan x + C"
+        ],
+        "answer": "-cos x + C"
+    },
+    {
+        "category": "integrals",
+        "question": "What is ∫ e^x dx?",
+        "options": [
+            "e^x + C",
+            "x·e^x + C",
+            "e^(x-1) + C",
+            "e^x/x + C"
+        ],
+        "answer": "e^x + C"
+    },
+    {
+        "category": "integrals",
+        "question": "What is ∫ 1/x dx?",
+        "options": [
+            "ln|x| + C",
+            "-1/x² + C",
+            "x·ln x + C",
+            "1/x² + C"
+        ],
+        "answer": "ln|x| + C"
+    },
+    {
+        "category": "integrals",
+        "question": "What is ∫ sec²x dx?",
+        "options": [
+            "tan x + C",
+            "sec x + C",
+            "cot x + C",
+            "2 sec x · tan x + C"
+        ],
+        "answer": "tan x + C"
+    },
+    {
+        "category": "integrals",
+        "question": "What is ∫₀¹ x² dx?",
+        "options": [
+            "1/3",
+            "1/2",
+            "1",
+            "2/3"
+        ],
+        "answer": "1/3"
+    },
+    {
+        "category": "integrals",
+        "question": "The Fundamental Theorem of Calculus Part 1 states d/dx[∫ₐˣ f(t)dt] equals?",
+        "options": [
+            "f(x)",
+            "f(a)",
+            "F(x) - F(a)",
+            "f'(x)"
+        ],
+        "answer": "f(x)"
+    },
+    {
+        "category": "integrals",
+        "question": "What is ∫ 1/√(1-x²) dx?",
+        "options": [
+            "arcsin x + C",
+            "arctan x + C",
+            "-arccos x + C",
+            "arcsin x + arccos x + C"
+        ],
+        "answer": "arcsin x + C"
+    },
+    {
+        "category": "integrals",
+        "question": "What is ∫ 1/(1+x²) dx?",
+        "options": [
+            "arctan x + C",
+            "arcsin x + C",
+            "ln(1+x²) + C",
+            "1/(2x) + C"
+        ],
+        "answer": "arctan x + C"
+    },
+    {
+        "category": "integrals",
+        "question": "What is ∫ tan x dx?",
+        "options": [
+            "ln|sec x| + C",
+            "-ln|cos x| + C",
+            "ln|cos x| + C",
+            "sec²x + C"
+        ],
+        "answer": "ln|sec x| + C"
+    },
+    {
+        "category": "integrals",
+        "question": "What is ∫ x·e^x dx?",
+        "options": [
+            "e^x(x-1) + C",
+            "x·e^x + C",
+            "e^x/x + C",
+            "x²e^x/2 + C"
+        ],
+        "answer": "e^x(x-1) + C"
+    },
+    {
+        "category": "integrals",
+        "question": "Using substitution, ∫ 2x·cos(x²) dx equals?",
+        "options": [
+            "sin(x²) + C",
+            "cos(x²) + C",
+            "-sin(x²) + C",
+            "2sin(x²) + C"
+        ],
+        "answer": "sin(x²) + C"
+    },
+    {
+        "category": "integrals",
+        "question": "What is ∫₀^π sin x dx?",
+        "options": [
+            "2",
+            "0",
+            "1",
+            "-2"
+        ],
+        "answer": "2"
+    },
+    {
+        "category": "integrals",
+        "question": "What is ∫ csc²x dx?",
+        "options": [
+            "-cot x + C",
+            "cot x + C",
+            "-csc x + C",
+            "tan x + C"
+        ],
+        "answer": "-cot x + C"
+    },
+    {
+        "category": "integrals",
+        "question": "The average value of f on [a,b] is given by?",
+        "options": [
+            "(1/(b-a)) ∫ₐᵇ f(x)dx",
+            "(1/2) ∫ₐᵇ f(x)dx",
+            "∫ₐᵇ f(x)dx",
+            "(f(a)+f(b))/2"
+        ],
+        "answer": "(1/(b-a)) ∫ₐᵇ f(x)dx"
+    },
+    {
+        "category": "integrals",
+        "question": "What is ∫ ln x dx?",
+        "options": [
+            "x·ln x - x + C",
+            "x·ln x + C",
+            "1/x + C",
+            "ln x / x + C"
+        ],
+        "answer": "x·ln x - x + C"
+    },
+    {
+        "category": "applications_of_integrals",
+        "question": "The area between curves y = f(x) and y = g(x) where f(x) ≥ g(x) on [a,b] is?",
+        "options": [
+            "∫ₐᵇ [f(x)-g(x)]dx",
+            "∫ₐᵇ [g(x)-f(x)]dx",
+            "∫ₐᵇ f(x)dx + ∫ₐᵇ g(x)dx",
+            "∫ₐᵇ f(x)·g(x)dx"
+        ],
+        "answer": "∫ₐᵇ [f(x)-g(x)]dx"
+    },
+    {
+        "category": "applications_of_integrals",
+        "question": "Using the disk method, the volume of revolution about the x-axis is?",
+        "options": [
+            "π ∫ₐᵇ [f(x)]² dx",
+            "2π ∫ₐᵇ f(x) dx",
+            "π ∫ₐᵇ f(x) dx",
+            "2π ∫ₐᵇ x·f(x) dx"
+        ],
+        "answer": "π ∫ₐᵇ [f(x)]² dx"
+    },
+    {
+        "category": "applications_of_integrals",
+        "question": "The shell method for volume about the y-axis gives?",
+        "options": [
+            "2π ∫ₐᵇ x·f(x) dx",
+            "π ∫ₐᵇ [f(x)]² dx",
+            "2π ∫ₐᵇ f(x) dx",
+            "∫ₐᵇ x·f(x) dx"
+        ],
+        "answer": "2π ∫ₐᵇ x·f(x) dx"
+    },
+    {
+        "category": "applications_of_integrals",
+        "question": "Arc length of y = f(x) from x=a to x=b is?",
+        "options": [
+            "∫ₐᵇ √(1+[f'(x)]²) dx",
+            "∫ₐᵇ [f'(x)]² dx",
+            "∫ₐᵇ √(f'(x)) dx",
+            "∫ₐᵇ (1+f'(x)) dx"
+        ],
+        "answer": "∫ₐᵇ √(1+[f'(x)]²) dx"
+    },
+    {
+        "category": "applications_of_integrals",
+        "question": "What does the definite integral ∫ₐᵇ f(x)dx represent geometrically when f(x) ≥ 0?",
+        "options": [
+            "Area under the curve",
+            "Slope of the curve",
+            "Volume of revolution",
+            "Arc length"
+        ],
+        "answer": "Area under the curve"
+    },
+    {
+        "category": "transcendental_functions",
+        "question": "The natural exponential function y = e^x is the inverse of?",
+        "options": [
+            "y = ln x",
+            "y = log₁₀ x",
+            "y = x^e",
+            "y = 10^x"
+        ],
+        "answer": "y = ln x"
+    },
+    {
+        "category": "transcendental_functions",
+        "question": "ln(ab) equals?",
+        "options": [
+            "ln a + ln b",
+            "ln a · ln b",
+            "ln a - ln b",
+            "(ln a)(ln b)"
+        ],
+        "answer": "ln a + ln b"
+    },
+    {
+        "category": "transcendental_functions",
+        "question": "ln(a/b) equals?",
+        "options": [
+            "ln a - ln b",
+            "ln a + ln b",
+            "ln a / ln b",
+            "ln(a-b)"
+        ],
+        "answer": "ln a - ln b"
+    },
+    {
+        "category": "transcendental_functions",
+        "question": "ln(aⁿ) equals?",
+        "options": [
+            "n · ln a",
+            "ln a + n",
+            "n + ln a",
+            "ln a / n"
+        ],
+        "answer": "n · ln a"
+    },
+    {
+        "category": "transcendental_functions",
+        "question": "What is d/dx(log_a(x))?",
+        "options": [
+            "1/(x · ln a)",
+            "ln a / x",
+            "1/(x · log a)",
+            "a/x"
+        ],
+        "answer": "1/(x · ln a)"
+    },
+    {
+        "category": "transcendental_functions",
+        "question": "sinh(x) is defined as?",
+        "options": [
+            "(e^x - e^(-x))/2",
+            "(e^x + e^(-x))/2",
+            "e^x / e^(-x)",
+            "(e^x - 1)/2"
+        ],
+        "answer": "(e^x - e^(-x))/2"
+    },
+    {
+        "category": "transcendental_functions",
+        "question": "cosh(x) is defined as?",
+        "options": [
+            "(e^x + e^(-x))/2",
+            "(e^x - e^(-x))/2",
+            "e^x + e^(-x)",
+            "(e^x + 1)/2"
+        ],
+        "answer": "(e^x + e^(-x))/2"
+    },
+    {
+        "category": "transcendental_functions",
+        "question": "d/dx(sinh x) equals?",
+        "options": [
+            "cosh x",
+            "-cosh x",
+            "sinh x",
+            "tanh x"
+        ],
+        "answer": "cosh x"
+    },
+    {
+        "category": "transcendental_functions",
+        "question": "cosh²x - sinh²x equals?",
+        "options": [
+            "1",
+            "0",
+            "-1",
+            "cosh(2x)"
+        ],
+        "answer": "1"
+    },
+    {
+        "category": "sequences_and_series",
+        "question": "A series Σaₙ converges if its sequence of partial sums?",
+        "options": [
+            "Converges to a finite limit",
+            "Diverges to infinity",
+            "Oscillates",
+            "Is bounded"
+        ],
+        "answer": "Converges to a finite limit"
+    },
+    {
+        "category": "sequences_and_series",
+        "question": "The geometric series Σ aᵣⁿ converges when |r| is?",
+        "options": [
+            "< 1",
+            "> 1",
+            "= 1",
+            "≤ 1"
+        ],
+        "answer": "< 1"
+    },
+    {
+        "category": "sequences_and_series",
+        "question": "The sum of geometric series a + ar + ar² + ... (|r|<1) equals?",
+        "options": [
+            "a/(1-r)",
+            "a/(1+r)",
+            "a·r/(1-r)",
+            "a(1-r)"
+        ],
+        "answer": "a/(1-r)"
+    },
+    {
+        "category": "sequences_and_series",
+        "question": "The harmonic series 1 + 1/2 + 1/3 + 1/4 + ... ?",
+        "options": [
+            "Diverges",
+            "Converges to 2",
+            "Converges to π²/6",
+            "Converges to ln 2"
+        ],
+        "answer": "Diverges"
+    },
+    {
+        "category": "sequences_and_series",
+        "question": "The p-series Σ 1/nᵖ converges when p is?",
+        "options": [
+            "> 1",
+            "< 1",
+            "= 1",
+            "≥ 1"
+        ],
+        "answer": "> 1"
+    },
+    {
+        "category": "sequences_and_series",
+        "question": "By the ratio test, Σaₙ converges absolutely if lim|a_{n+1}/aₙ| equals?",
+        "options": [
+            "< 1",
+            "> 1",
+            "= 1",
+            "= 0"
+        ],
+        "answer": "< 1"
+    },
+    {
+        "category": "sequences_and_series",
+        "question": "The nth term test says: if lim aₙ ≠ 0 then Σaₙ?",
+        "options": [
+            "Diverges",
+            "Converges",
+            "May converge or diverge",
+            "Converges conditionally"
+        ],
+        "answer": "Diverges"
+    },
+    {
+        "category": "sequences_and_series",
+        "question": "The Maclaurin series for e^x is?",
+        "options": [
+            "Σ xⁿ/n!",
+            "Σ xⁿ/n",
+            "Σ (-1)ⁿxⁿ/n!",
+            "Σ xⁿ"
+        ],
+        "answer": "Σ xⁿ/n!"
+    },
+    {
+        "category": "sequences_and_series",
+        "question": "The Maclaurin series for sin x is?",
+        "options": [
+            "Σ (-1)ⁿ x^(2n+1)/(2n+1)!",
+            "Σ (-1)ⁿ x^(2n)/(2n)!",
+            "Σ xⁿ/n!",
+            "Σ x^(2n+1)/(2n+1)!"
+        ],
+        "answer": "Σ (-1)ⁿ x^(2n+1)/(2n+1)!"
+    },
+    {
+        "category": "sequences_and_series",
+        "question": "The Maclaurin series for cos x is?",
+        "options": [
+            "Σ (-1)ⁿ x^(2n)/(2n)!",
+            "Σ (-1)ⁿ x^(2n+1)/(2n+1)!",
+            "Σ xⁿ/n!",
+            "Σ x^(2n)/(2n)!"
+        ],
+        "answer": "Σ (-1)ⁿ x^(2n)/(2n)!"
+    },
+    {
+        "category": "sequences_and_series",
+        "question": "The radius of convergence of the power series Σ xⁿ/n! is?",
+        "options": [
+            "∞",
+            "1",
+            "0",
+            "e"
+        ],
+        "answer": "∞"
+    },
+    {
+        "category": "sequences_and_series",
+        "question": "The alternating series Σ(-1)ⁿaₙ converges if aₙ is decreasing and lim aₙ equals?",
+        "options": [
+            "0",
+            "1",
+            "-1",
+            "∞"
+        ],
+        "answer": "0"
+    },
+    {
+        "category": "sequences_and_series",
+        "question": "The Taylor series for 1/(1-x) about x=0 is?",
+        "options": [
+            "Σ xⁿ for |x|<1",
+            "Σ (-1)ⁿxⁿ",
+            "Σ xⁿ/n!",
+            "Σ nxⁿ"
+        ],
+        "answer": "Σ xⁿ for |x|<1"
+    },
+    {
+        "category": "polar_and_parametric",
+        "question": "The parametric equations x = r·cos θ, y = r·sin θ define what curve when r is constant?",
+        "options": [
+            "A circle",
+            "An ellipse",
+            "A parabola",
+            "A line"
+        ],
+        "answer": "A circle"
+    },
+    {
+        "category": "polar_and_parametric",
+        "question": "In polar coordinates, the area enclosed by r = f(θ) from θ=α to θ=β is?",
+        "options": [
+            "(1/2)∫[r²]dθ",
+            "∫ r dθ",
+            "∫ r² dθ",
+            "(1/2)∫ r dθ"
+        ],
+        "answer": "(1/2)∫[r²]dθ"
+    },
+    {
+        "category": "polar_and_parametric",
+        "question": "For parametric curve x=f(t), y=g(t), dy/dx equals?",
+        "options": [
+            "(dy/dt)/(dx/dt)",
+            "(dx/dt)/(dy/dt)",
+            "dy/dt · dx/dt",
+            "dy/dt + dx/dt"
+        ],
+        "answer": "(dy/dt)/(dx/dt)"
+    },
+    {
+        "category": "polar_and_parametric",
+        "question": "The polar equation r = a represents?",
+        "options": [
+            "A circle centered at origin",
+            "A line through origin",
+            "A spiral",
+            "An ellipse"
+        ],
+        "answer": "A circle centered at origin"
+    },
+    {
+        "category": "polar_and_parametric",
+        "question": "The relation between polar and Cartesian coordinates is r² equals?",
+        "options": [
+            "x² + y²",
+            "x² - y²",
+            "xy",
+            "x + y"
+        ],
+        "answer": "x² + y²"
+    },
+    {
+        "category": "vectors_and_3d",
+        "question": "The dot product of vectors A and B equals?",
+        "options": [
+            "|A||B|cos θ",
+            "|A||B|sin θ",
+            "|A||B|tan θ",
+            "|A-B|"
+        ],
+        "answer": "|A||B|cos θ"
+    },
+    {
+        "category": "vectors_and_3d",
+        "question": "The cross product A × B has magnitude?",
+        "options": [
+            "|A||B|sin θ",
+            "|A||B|cos θ",
+            "|A|+|B|",
+            "|A||B|"
+        ],
+        "answer": "|A||B|sin θ"
+    },
+    {
+        "category": "vectors_and_3d",
+        "question": "Two vectors are perpendicular if their dot product equals?",
+        "options": [
+            "0",
+            "1",
+            "-1",
+            "|A||B|"
+        ],
+        "answer": "0"
+    },
+    {
+        "category": "vectors_and_3d",
+        "question": "The equation of a plane with normal vector n = (a,b,c) through point (x₀,y₀,z₀) is?",
+        "options": [
+            "a(x-x₀)+b(y-y₀)+c(z-z₀)=0",
+            "ax+by+cz=0",
+            "a(x+x₀)+b(y+y₀)+c(z+z₀)=0",
+            "ax₀+by₀+cz₀=1"
+        ],
+        "answer": "a(x-x₀)+b(y-y₀)+c(z-z₀)=0"
+    },
+    {
+        "category": "vectors_and_3d",
+        "question": "The distance from a point P to a plane ax+by+cz=d is?",
+        "options": [
+            "|ax₀+by₀+cz₀-d|/√(a²+b²+c²)",
+            "|ax₀+by₀+cz₀-d|",
+            "√(a²+b²+c²)",
+            "(ax₀+by₀+cz₀)/d"
+        ],
+        "answer": "|ax₀+by₀+cz₀-d|/√(a²+b²+c²)"
+    },
+    {
+        "category": "vectors_and_3d",
+        "question": "The magnitude of vector v = (a, b, c) is?",
+        "options": [
+            "√(a²+b²+c²)",
+            "a+b+c",
+            "a²+b²+c²",
+            "√(a+b+c)"
+        ],
+        "answer": "√(a²+b²+c²)"
+    },
+    {
+        "category": "vectors_and_3d",
+        "question": "The unit vector in the direction of v is?",
+        "options": [
+            "v/|v|",
+            "|v|/v",
+            "v·|v|",
+            "v - |v|"
+        ],
+        "answer": "v/|v|"
+    },
+    {
+        "category": "multivariable_calculus",
+        "question": "The partial derivative ∂f/∂x is obtained by treating y as?",
+        "options": [
+            "A constant",
+            "A variable",
+            "Zero",
+            "A function of x"
+        ],
+        "answer": "A constant"
+    },
+    {
+        "category": "multivariable_calculus",
+        "question": "The gradient of f(x,y) is?",
+        "options": [
+            "(∂f/∂x, ∂f/∂y)",
+            "(∂f/∂y, ∂f/∂x)",
+            "∂f/∂x + ∂f/∂y",
+            "∂²f/∂x∂y"
+        ],
+        "answer": "(∂f/∂x, ∂f/∂y)"
+    },
+    {
+        "category": "multivariable_calculus",
+        "question": "The gradient vector ∇f points in the direction of?",
+        "options": [
+            "Maximum rate of increase of f",
+            "Maximum rate of decrease of f",
+            "Zero rate of change",
+            "The normal to the level surface"
+        ],
+        "answer": "Maximum rate of increase of f"
+    },
+    {
+        "category": "multivariable_calculus",
+        "question": "The chain rule for z = f(x,y) where x=x(t), y=y(t) gives dz/dt as?",
+        "options": [
+            "(∂f/∂x)(dx/dt) + (∂f/∂y)(dy/dt)",
+            "(∂f/∂x)(∂f/∂y)(dx/dt)(dy/dt)",
+            "∂f/∂x + ∂f/∂y",
+            "(dx/dt)(dy/dt)"
+        ],
+        "answer": "(∂f/∂x)(dx/dt) + (∂f/∂y)(dy/dt)"
+    },
+    {
+        "category": "multivariable_calculus",
+        "question": "A saddle point of f(x,y) satisfies ∇f = 0 and the second derivative test gives D?",
+        "options": [
+            "< 0",
+            "> 0 with f_xx > 0",
+            "> 0 with f_xx < 0",
+            "= 0"
+        ],
+        "answer": "< 0"
+    },
+    {
+        "category": "multivariable_calculus",
+        "question": "The directional derivative of f in direction u equals?",
+        "options": [
+            "∇f · u",
+            "|∇f| · |u|",
+            "∇f / |u|",
+            "|∇f - u|"
+        ],
+        "answer": "∇f · u"
+    },
+    {
+        "category": "multivariable_calculus",
+        "question": "For f(x,y) with a local maximum at (a,b), which must hold?",
+        "options": [
+            "∂f/∂x = 0 and ∂f/∂y = 0",
+            "∂f/∂x > 0 and ∂f/∂y > 0",
+            "∂f/∂x < 0 and ∂f/∂y < 0",
+            "∂²f/∂x² = 0"
+        ],
+        "answer": "∂f/∂x = 0 and ∂f/∂y = 0"
+    },
+    {
+        "category": "multivariable_calculus",
+        "question": "The double integral ∬_R f(x,y) dA over region R computes?",
+        "options": [
+            "Volume under z=f(x,y) above R",
+            "Area of region R",
+            "Surface area of f",
+            "Length of f over R"
+        ],
+        "answer": "Volume under z=f(x,y) above R"
+    },
+    {
+        "category": "differential_equations",
+        "question": "A separable ODE dy/dx = g(x)h(y) is solved by?",
+        "options": [
+            "Separating variables: dy/h(y) = g(x)dx",
+            "Integrating both sides directly",
+            "Using integrating factors",
+            "Substituting y = vx"
+        ],
+        "answer": "Separating variables: dy/h(y) = g(x)dx"
+    },
+    {
+        "category": "differential_equations",
+        "question": "The general solution to dy/dx = ky is?",
+        "options": [
+            "y = Ce^(kx)",
+            "y = kx + C",
+            "y = Ce^(-kx)",
+            "y = k·ln x + C"
+        ],
+        "answer": "y = Ce^(kx)"
+    },
+    {
+        "category": "differential_equations",
+        "question": "An integrating factor μ(x) for y' + P(x)y = Q(x) is?",
+        "options": [
+            "e^(∫P(x)dx)",
+            "e^(∫Q(x)dx)",
+            "P(x)",
+            "1/P(x)"
+        ],
+        "answer": "e^(∫P(x)dx)"
+    },
+    {
+        "category": "trigonometry",
+        "question": "sin²x + cos²x equals?",
+        "options": [
+            "1",
+            "0",
+            "sin(2x)",
+            "2"
+        ],
+        "answer": "1"
+    },
+    {
+        "category": "trigonometry",
+        "question": "1 + tan²x equals?",
+        "options": [
+            "sec²x",
+            "csc²x",
+            "cos²x",
+            "sin²x"
+        ],
+        "answer": "sec²x"
+    },
+    {
+        "category": "trigonometry",
+        "question": "1 + cot²x equals?",
+        "options": [
+            "csc²x",
+            "sec²x",
+            "tan²x",
+            "cos²x"
+        ],
+        "answer": "csc²x"
+    },
+    {
+        "category": "trigonometry",
+        "question": "sin(2x) equals?",
+        "options": [
+            "2 sin x cos x",
+            "sin²x - cos²x",
+            "cos²x - sin²x",
+            "2 cos²x - 1"
+        ],
+        "answer": "2 sin x cos x"
+    },
+    {
+        "category": "trigonometry",
+        "question": "cos(2x) equals?",
+        "options": [
+            "cos²x - sin²x",
+            "2 sin x cos x",
+            "sin²x + cos²x",
+            "2 sin²x - 1"
+        ],
+        "answer": "cos²x - sin²x"
+    },
+    {
+        "category": "trigonometry",
+        "question": "sin²x expressed using double angle formula is?",
+        "options": [
+            "(1 - cos 2x)/2",
+            "(1 + cos 2x)/2",
+            "cos(2x)",
+            "1 - cos²x only"
+        ],
+        "answer": "(1 - cos 2x)/2"
+    },
+    {
+        "category": "trigonometry",
+        "question": "cos²x expressed using double angle formula is?",
+        "options": [
+            "(1 + cos 2x)/2",
+            "(1 - cos 2x)/2",
+            "sin(2x)/2",
+            "1 - sin²x only"
+        ],
+        "answer": "(1 + cos 2x)/2"
+    },
+    {
+        "category": "conic_sections",
+        "question": "The standard equation of an ellipse centered at the origin with semi-axes a and b is?",
+        "options": [
+            "x²/a² + y²/b² = 1",
+            "x²/a² - y²/b² = 1",
+            "y² = 4ax",
+            "x² + y² = a²"
+        ],
+        "answer": "x²/a² + y²/b² = 1"
+    },
+    {
+        "category": "conic_sections",
+        "question": "The standard equation of a hyperbola opening left/right is?",
+        "options": [
+            "x²/a² - y²/b² = 1",
+            "x²/a² + y²/b² = 1",
+            "y² = 4ax",
+            "y²/a² - x²/b² = 1"
+        ],
+        "answer": "x²/a² - y²/b² = 1"
+    },
+    {
+        "category": "conic_sections",
+        "question": "The equation y² = 4ax represents?",
+        "options": [
+            "A parabola",
+            "An ellipse",
+            "A hyperbola",
+            "A circle"
+        ],
+        "answer": "A parabola"
+    },
+    {
+        "category": "conic_sections",
+        "question": "For the ellipse x²/a² + y²/b² = 1 with a > b, the foci lie at?",
+        "options": [
+            "(±c, 0) where c²=a²-b²",
+            "(0, ±c) where c²=a²-b²",
+            "(±a, 0)",
+            "(0, ±b)"
+        ],
+        "answer": "(±c, 0) where c²=a²-b²"
+    },
+    {
+        "category": "improper_integrals",
+        "question": "∫₁^∞ 1/x² dx equals?",
+        "options": [
+            "1",
+            "∞",
+            "0",
+            "1/2"
+        ],
+        "answer": "1"
+    },
+    {
+        "category": "improper_integrals",
+        "question": "∫₁^∞ 1/x dx equals?",
+        "options": [
+            "∞ (diverges)",
+            "1",
+            "0",
+            "ln 2"
+        ],
+        "answer": "∞ (diverges)"
+    },
+    {
+        "category": "improper_integrals",
+        "question": "∫₀^∞ e^(-x) dx equals?",
+        "options": [
+            "1",
+            "0",
+            "∞",
+            "e"
+        ],
+        "answer": "1"
+    },
+    {
+        "category": "improper_integrals",
+        "question": "An improper integral ∫ₐ^∞ f(x)dx is evaluated as?",
+        "options": [
+            "lim_{t→∞} ∫ₐᵗ f(x)dx",
+            "∫ₐ^∞ f(x)dx directly",
+            "lim_{a→0} ∫ₐ^∞ f(x)dx",
+            "f(∞) - f(a)"
+        ],
+        "answer": "lim_{t→∞} ∫ₐᵗ f(x)dx"
+    },
+    {
+        "category": "integration_techniques",
+        "question": "Integration by parts uses the formula?",
+        "options": [
+            "∫u dv = uv - ∫v du",
+            "∫u dv = uv + ∫v du",
+            "∫u dv = u·v' + v·u'",
+            "∫u dv = u/v - ∫v/u du"
+        ],
+        "answer": "∫u dv = uv - ∫v du"
+    },
+    {
+        "category": "integration_techniques",
+        "question": "To integrate ∫ sin²x dx, the best technique is?",
+        "options": [
+            "Use identity sin²x = (1-cos2x)/2",
+            "Integration by parts",
+            "Substitution u = sin x",
+            "Partial fractions"
+        ],
+        "answer": "Use identity sin²x = (1-cos2x)/2"
+    },
+    {
+        "category": "integration_techniques",
+        "question": "For ∫ 1/(x²-1) dx, the best technique is?",
+        "options": [
+            "Partial fraction decomposition",
+            "Trigonometric substitution",
+            "Integration by parts",
+            "U-substitution"
+        ],
+        "answer": "Partial fraction decomposition"
+    },
+    {
+        "category": "integration_techniques",
+        "question": "For ∫ √(a²-x²) dx, the best substitution is?",
+        "options": [
+            "x = a sin θ",
+            "x = a tan θ",
+            "x = a sec θ",
+            "x = a cos θ"
+        ],
+        "answer": "x = a sin θ"
+    },
+    {
+        "category": "integration_techniques",
+        "question": "For ∫ √(a²+x²) dx, the best substitution is?",
+        "options": [
+            "x = a tan θ",
+            "x = a sin θ",
+            "x = a sec θ",
+            "x = a sinh t"
+        ],
+        "answer": "x = a tan θ"
+    },
+    {
+        "category": "integration_techniques",
+        "question": "For ∫ √(x²-a²) dx, the best substitution is?",
+        "options": [
+            "x = a sec θ",
+            "x = a sin θ",
+            "x = a tan θ",
+            "x = a cosh t"
+        ],
+        "answer": "x = a sec θ"
+    }
+]
